@@ -1,6 +1,8 @@
-# One Day in the World — 29 November 2026
+[![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
+[![Rank](https://make.fun/badge/news-image-20261129/prabowo888888-cmyk/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129)
+[![Reward](https://make.fun/badge/news-image-20261129/prabowo888888-cmyk/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
 
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261129-blue)](https://make.fun/competitions/news-image-20261129)
+# One Day in the World — 29 November 2026
 
 This program delivers a single front-page poster that packs the leading
 stories of Sunday 29 November 2026 into one picture. The date sits across
